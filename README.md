@@ -8,6 +8,8 @@
 [![Follow on X](https://img.shields.io/badge/follow-%40didi__xbt-black?logo=x)](https://x.com/didi_xbt)
 
 > Follow [@didi_xbt](https://x.com/didi_xbt) on X for daily hacking and AI tool drops.
+>
+> **Interactive Playbook Atlas:** [Browse all 94 osm playbooks visually](https://didixbtt.github.io/osm-guide/)
 
 ## Contents
 
